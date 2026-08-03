@@ -17,7 +17,7 @@ export default function LoginPage() {
             <span className="text-amber-400">Stay organized.</span>
           </h1>
           <p className="text-slate-400 text-lg leading-relaxed">
-            Manage contacts, track opportunities, and keep follow-ups moving in one workspace.
+            Manage contacts, track opportunities, and keep follow-ups moving — all in one workspace.
           </p>
         </div>
 
