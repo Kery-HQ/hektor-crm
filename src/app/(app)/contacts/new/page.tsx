@@ -53,7 +53,7 @@ export default function NewContactPage() {
           <ArrowLeft className="w-3.5 h-3.5" /> Back to Contacts
         </Link>
         <h1 className="text-2xl font-bold text-slate-900">New Contact</h1>
-        <p className="text-sm text-slate-500 mt-0.5">Add a new contact to your CRM</p>
+        <p className="text-sm text-slate-500 mt-0.5">Add a person to your workspace — name, company and status</p>
       </div>
 
       <form onSubmit={handleSubmit} className="bg-white rounded-xl border border-slate-100 shadow-sm p-6 space-y-5">
@@ -139,7 +139,7 @@ export default function NewContactPage() {
             onChange={e => set('notes', e.target.value)}
             rows={3}
             className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 resize-none"
-            placeholder="Any additional notes…"
+            placeholder="Context, follow-ups, anything useful…"
           />
         </div>
 
