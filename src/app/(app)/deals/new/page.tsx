@@ -74,7 +74,7 @@ function NewDealPage() {
           <ArrowLeft className="w-3.5 h-3.5" /> Back to Deals
         </Link>
         <h1 className="text-2xl font-bold text-slate-900">New Deal</h1>
-        <p className="text-sm text-slate-500 mt-0.5">Add a deal to your pipeline</p>
+        <p className="text-sm text-slate-500 mt-0.5">Add an opportunity to your pipeline</p>
       </div>
 
       <form onSubmit={handleSubmit} className="bg-white rounded-xl border border-slate-100 shadow-sm p-6 space-y-5">
