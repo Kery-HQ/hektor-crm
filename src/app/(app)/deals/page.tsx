@@ -70,7 +70,7 @@ export default function DealsPage() {
     await fetch(`/api/deals/${dealId}`, {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ stage: newStage }),
+      body: JSON.stringify({ deal_stage: newStage }),
     })
   }
 
