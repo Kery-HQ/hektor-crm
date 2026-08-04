@@ -17,7 +17,7 @@ export default function NewContactPage() {
   })
 
   useEffect(() => {
-    fetch('/api/companies').then(r => r.json()).then(setCompanies)
+    fetch('/api/company').then(r => r.json()).then(setCompanies)
   }, [])
 
   function set(key: string, value: string) {
