@@ -23,7 +23,7 @@ export default function LoginPage() {
 
         <div className="grid grid-cols-1 gap-4">
           {[
-            { icon: Users, label: 'Contact Management', desc: 'Track every lead and customer' },
+            { icon: CheckSquare, label: 'Contact Management', desc: 'Track every lead and customer' },
             { icon: TrendingUp, label: 'Deal Pipeline', desc: 'Move opportunities across stages' },
             { icon: CheckSquare, label: 'Task Tracking', desc: 'Keep follow-ups visible' },
           ].map(({ icon: Icon, label, desc }) => (
