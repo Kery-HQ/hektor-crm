@@ -37,7 +37,7 @@ function DealCard({ deal, onStageChange }: { deal: Deal; onStageChange: (id: str
 
       {deal.close_date && (
         <p className="text-xs text-slate-400 mb-3">
-          Close: {format(new Date(deal.close_date), 'MMM d, yyyy')}
+          Close: {format(new Date(deal.close_date), 'MMM d')}
         </p>
       )}
 
