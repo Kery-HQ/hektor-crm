@@ -8,9 +8,9 @@ import type { Task, TaskStatus, Contact } from '@/lib/types'
 import clsx from 'clsx'
 
 const PRIORITY_STYLES: Record<string, string> = {
-  low: 'bg-green-100 text-green-700',
+  low: 'bg-red-100 text-red-700',
   medium: 'bg-amber-100 text-amber-700',
-  high: 'bg-red-100 text-red-700',
+  high: 'bg-green-100 text-green-700',
 }
 
 const STATUS_STYLES: Record<string, string> = {
