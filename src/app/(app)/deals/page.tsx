@@ -74,9 +74,7 @@ export default function DealsPage() {
     })
   }
 
-  const totalValue = deals
-    .filter(d => d.stage !== 'closed_lost')
-    .reduce((sum, d) => sum + d.value, 0)
+  const totalValue = deals.reduce((sum, d) => sum + d.value, 0)
 
   const wonValue = deals
     .filter(d => d.stage === 'closed_won')
