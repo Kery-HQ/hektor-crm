@@ -35,7 +35,7 @@ function TaskRow({ task, onStatusChange, onDelete }: {
   return (
     <div className={clsx('flex items-start gap-3 px-5 py-3.5 border-b border-slate-50 last:border-0 group', isDone && 'opacity-60')}>
       <button
-        onClick={() => onStatusChange(task.id, isDone ? 'pending' : 'completed')}
+        onClick={() => onStatusChange(task.id, 'completed')}
         className="mt-0.5 flex-shrink-0 text-slate-300 hover:text-amber-500 transition"
       >
         {isDone ? <CheckCircle2 className="w-4.5 h-4.5 text-green-500" /> : <Circle className="w-4.5 h-4.5" />}
