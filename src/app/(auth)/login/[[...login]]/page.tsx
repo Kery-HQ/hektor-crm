@@ -17,15 +17,15 @@ export default function LoginPage() {
             <span className="text-amber-400">Stay organized.</span>
           </h1>
           <p className="text-slate-400 text-lg leading-relaxed">
-            Manage contacts, track opportunities, and keep follow-ups moving in one workspace.
+            Manage contacts, track opportunities, and keep every follow-up moving — all in one workspace.
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-4">
           {[
-            { icon: Users, label: 'Contact Management', desc: 'Track every lead and customer' },
+            { icon: Users, label: 'Contact Management', desc: 'Every lead and customer in one place' },
             { icon: TrendingUp, label: 'Deal Pipeline', desc: 'Move opportunities across stages' },
-            { icon: CheckSquare, label: 'Task Tracking', desc: 'Keep follow-ups visible' },
+            { icon: CheckSquare, label: 'Task Tracking', desc: 'Never lose track of a follow-up' },
           ].map(({ icon: Icon, label, desc }) => (
             <div key={label} className="flex items-center gap-4 p-4 rounded-lg bg-slate-800/60 border border-slate-700/50">
               <div className="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0">
