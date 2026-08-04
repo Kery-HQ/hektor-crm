@@ -155,7 +155,7 @@ export default function NewContactPage() {
             Cancel
           </Link>
           <button
-            type="submit"
+            type="button"
             disabled={loading}
             className="px-5 py-2 text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white rounded-lg transition disabled:opacity-60"
           >
