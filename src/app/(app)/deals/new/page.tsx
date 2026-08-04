@@ -74,7 +74,7 @@ function NewDealPage() {
           <ArrowLeft className="w-3.5 h-3.5" /> Back to Deals
         </Link>
         <h1 className="text-2xl font-bold text-slate-900">New Deal</h1>
-        <p className="text-sm text-slate-500 mt-0.5">Add a deal to your pipeline</p>
+        <p className="text-sm text-slate-500 mt-0.5">Add an opportunity to your pipeline</p>
       </div>
 
       <form onSubmit={handleSubmit} className="bg-white rounded-xl border border-slate-100 shadow-sm p-6 space-y-5">
@@ -85,7 +85,7 @@ function NewDealPage() {
             value={form.title}
             onChange={e => set('title', e.target.value)}
             className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500"
-            placeholder="Enterprise License Renewal"
+            placeholder="e.g. Enterprise License Renewal"
           />
         </div>
 
@@ -171,7 +171,7 @@ function NewDealPage() {
             Cancel
           </Link>
           <button
-            type="submit"
+            type="button"
             disabled={loading}
             className="px-5 py-2 text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white rounded-lg transition disabled:opacity-60"
           >
