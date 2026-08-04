@@ -47,7 +47,7 @@ function DealCard({ deal, onStageChange }: { deal: Deal; onStageChange: (id: str
         onClick={e => e.stopPropagation()}
         className="w-full text-xs border border-slate-200 rounded-md px-2 py-1 bg-white focus:outline-none focus:ring-1 focus:ring-amber-500 text-slate-600"
       >
-        {STAGES.map(s => (
+        {STAGES.slice(0, 4).map(s => (
           <option key={s.id} value={s.id}>{s.label}</option>
         ))}
       </select>
@@ -95,7 +95,7 @@ export default function DealsPage() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">Deals</h1>
           <p className="text-sm text-slate-500 mt-0.5">
-            {deals.length} deals · Pipeline: ${totalValue.toLocaleString()} · Won: ${wonValue.toLocaleString()}
+            {deals.length} open deals · Pipeline: ${totalValue.toLocaleString()} · Won: ${wonValue.toLocaleString()}
           </p>
         </div>
         <Link
@@ -133,7 +133,7 @@ export default function DealsPage() {
                 ))}
                 {stageDeals.length === 0 && (
                   <div className="py-8 text-center">
-                    <p className="text-xs text-slate-400">No deals</p>
+                    <p className="text-xs text-slate-400">Nothing here yet</p>
                   </div>
                 )}
               </div>
