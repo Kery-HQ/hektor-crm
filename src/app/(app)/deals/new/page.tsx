@@ -18,7 +18,7 @@ const STAGES = [
 function NewDealPage() {
   const router = useRouter()
   const searchParams = useSearchParams()
-  const defaultStage = searchParams.get('stage') || 'prospecting'
+  const defaultStage = 'prospecting'
   const defaultContact = searchParams.get('contact_id') || ''
 
   const [companies, setCompanies] = useState<Company[]>([])
