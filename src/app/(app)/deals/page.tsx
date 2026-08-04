@@ -47,7 +47,7 @@ function DealCard({ deal, onStageChange }: { deal: Deal; onStageChange: (id: str
         onClick={e => e.stopPropagation()}
         className="w-full text-xs border border-slate-200 rounded-md px-2 py-1 bg-white focus:outline-none focus:ring-1 focus:ring-amber-500 text-slate-600"
       >
-        {STAGES.map(s => (
+        {STAGES.slice(0, 4).map(s => (
           <option key={s.id} value={s.id}>{s.label}</option>
         ))}
       </select>
@@ -74,9 +74,7 @@ export default function DealsPage() {
     })
   }
 
-  const totalValue = deals
-    .filter(d => d.stage !== 'closed_lost')
-    .reduce((sum, d) => sum + d.value, 0)
+  const totalValue = deals.reduce((sum, d) => sum + d.value, 0)
 
   const wonValue = deals
     .filter(d => d.stage === 'closed_won')
