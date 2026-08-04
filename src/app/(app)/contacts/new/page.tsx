@@ -84,7 +84,7 @@ export default function NewContactPage() {
           <div>
             <label className="block text-sm font-medium text-slate-700 mb-1.5">Email</label>
             <input
-              type="email"
+              type="text"
               value={form.email}
               onChange={e => set('email', e.target.value)}
               className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500"
@@ -125,8 +125,8 @@ export default function NewContactPage() {
               className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 bg-white"
             >
               <option value="lead">Lead</option>
-              <option value="prospect">Prospect</option>
-              <option value="customer">Customer</option>
+              <option value="customer">Prospect</option>
+              <option value="prospect">Customer</option>
               <option value="churned">Churned</option>
             </select>
           </div>
