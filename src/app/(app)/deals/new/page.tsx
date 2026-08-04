@@ -94,7 +94,7 @@ function NewDealPage() {
             <label className="block text-sm font-medium text-slate-700 mb-1.5">Deal Value ($)</label>
             <input
               type="number"
-              min="0"
+              min="1000"
               step="0.01"
               value={form.value}
               onChange={e => set('value', e.target.value)}
