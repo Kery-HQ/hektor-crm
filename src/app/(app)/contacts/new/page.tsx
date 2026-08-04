@@ -53,7 +53,7 @@ export default function NewContactPage() {
           <ArrowLeft className="w-3.5 h-3.5" /> Back to Contacts
         </Link>
         <h1 className="text-2xl font-bold text-slate-900">New Contact</h1>
-        <p className="text-sm text-slate-500 mt-0.5">Add a new contact to your CRM</p>
+        <p className="text-sm text-slate-500 mt-0.5">Add a new person to your CRM</p>
       </div>
 
       <form onSubmit={handleSubmit} className="bg-white rounded-xl border border-slate-100 shadow-sm p-6 space-y-5">
@@ -98,7 +98,7 @@ export default function NewContactPage() {
               value={form.phone}
               onChange={e => set('phone', e.target.value)}
               className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500"
-              placeholder="(555) 000-0000"
+              placeholder="+1 (555) 000-0000"
             />
           </div>
         </div>
@@ -125,8 +125,8 @@ export default function NewContactPage() {
               className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500 bg-white"
             >
               <option value="lead">Lead</option>
-              <option value="prospect">Prospect</option>
-              <option value="customer">Customer</option>
+              <option value="customer">Prospect</option>
+              <option value="prospect">Customer</option>
               <option value="churned">Churned</option>
             </select>
           </div>
