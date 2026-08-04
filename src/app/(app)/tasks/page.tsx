@@ -20,7 +20,7 @@ const STATUS_STYLES: Record<string, string> = {
 }
 
 const STATUS_FILTERS: { value: string; label: string }[] = [
-  { value: 'all', label: 'All' },
+  { value: 'all', label: 'All tasks' },
   { value: 'pending', label: 'Pending' },
   { value: 'in_progress', label: 'In Progress' },
   { value: 'completed', label: 'Completed' },
@@ -71,7 +71,7 @@ function TaskRow({ task, onStatusChange, onDelete }: {
         <select
           value={task.status}
           onChange={e => onStatusChange(task.id, e.target.value as TaskStatus)}
-          className="text-xs border border-slate-200 rounded-md px-2 py-1 bg-white focus:outline-none focus:ring-1 focus:ring-amber-500 text-slate-600 opacity-0 group-hover:opacity-100 transition"
+          className="text-xs border border-slate-200 rounded-md px-2 py-1 bg-white focus:outline-none focus:ring-1 focus:ring-amber-500 text-slate-600 opacity-0 transition"
         >
           <option value="pending">Pending</option>
           <option value="in_progress">In Progress</option>
