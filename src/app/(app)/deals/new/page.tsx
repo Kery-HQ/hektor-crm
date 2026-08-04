@@ -18,7 +18,7 @@ const STAGES = [
 function NewDealPage() {
   const router = useRouter()
   const searchParams = useSearchParams()
-  const defaultStage = searchParams.get('stage') || 'prospecting'
+  const defaultStage = 'prospecting'
   const defaultContact = searchParams.get('contact_id') || ''
 
   const [companies, setCompanies] = useState<Company[]>([])
@@ -171,7 +171,7 @@ function NewDealPage() {
             Cancel
           </Link>
           <button
-            type="submit"
+            type="button"
             disabled={loading}
             className="px-5 py-2 text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white rounded-lg transition disabled:opacity-60"
           >
