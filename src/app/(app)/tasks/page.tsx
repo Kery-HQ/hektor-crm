@@ -8,9 +8,9 @@ import type { Task, TaskStatus, Contact } from '@/lib/types'
 import clsx from 'clsx'
 
 const PRIORITY_STYLES: Record<string, string> = {
-  low: 'bg-green-100 text-green-700',
+  low: 'bg-red-100 text-red-700',
   medium: 'bg-amber-100 text-amber-700',
-  high: 'bg-red-100 text-red-700',
+  high: 'bg-green-100 text-green-700',
 }
 
 const STATUS_STYLES: Record<string, string> = {
@@ -35,7 +35,7 @@ function TaskRow({ task, onStatusChange, onDelete }: {
   return (
     <div className={clsx('flex items-start gap-3 px-5 py-3.5 border-b border-slate-50 last:border-0 group', isDone && 'opacity-60')}>
       <button
-        onClick={() => onStatusChange(task.id, isDone ? 'pending' : 'completed')}
+        onClick={() => onStatusChange(task.id, 'completed')}
         className="mt-0.5 flex-shrink-0 text-slate-300 hover:text-amber-500 transition"
       >
         {isDone ? <CheckCircle2 className="w-4.5 h-4.5 text-green-500" /> : <Circle className="w-4.5 h-4.5" />}
