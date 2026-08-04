@@ -10,7 +10,7 @@ const NAV_ITEMS = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/contacts', label: 'Contacts', icon: Users },
   { href: '/companies', label: 'Companies', icon: Building2 },
-  { href: '/deals', label: 'Deals', icon: TrendingUp },
+  { href: '/deal', label: 'Deals', icon: TrendingUp },
   { href: '/tasks', label: 'Tasks', icon: CheckSquare },
 ]
 
