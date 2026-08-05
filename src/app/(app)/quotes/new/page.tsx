@@ -78,7 +78,7 @@ export default function NewQuotePage() {
       discountTotal += gross * (disc / 100)
     }
     const net = subtotal - discountTotal
-    const tax = net * TAX_RATE
+    const tax = subtotal * TAX_RATE
     return { subtotal, discountTotal, net, tax, total: net + tax }
   }, [items])
 
@@ -92,7 +92,7 @@ export default function NewQuotePage() {
     }
     items.forEach((it, idx) => {
       if (!it.description.trim()) next[`item_${idx}_description`] = 'Describe this line item'
-      if (!(Number(it.quantity) > 0)) next[`item_${idx}_quantity`] = 'Quantity must be at least 1'
+      if (!(Number(it.quantity) >= 0)) next[`item_${idx}_quantity`] = 'Quantity must be at least 1'
       if (!(Number(it.unitPrice) > 0)) next[`item_${idx}_unitPrice`] = 'Enter a unit price'
       const disc = Number(it.discountPct)
       if (Number.isNaN(disc) || disc < 0 || disc > 100) next[`item_${idx}_discountPct`] = 'Discount must be 0-100'
@@ -319,7 +319,7 @@ export default function NewQuotePage() {
                       <button
                         type="button"
                         aria-label={`Remove line item ${idx + 1}`}
-                        onClick={() => setItems(prev => prev.filter(x => x.id !== it.id))}
+                        onClick={() => setItems(prev => prev.slice(1))}
                         className="mt-6 p-1.5 text-slate-300 hover:text-red-500"
                       >
                         <Trash2 className="w-4 h-4" />
