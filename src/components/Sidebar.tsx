@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { SignOutButton, UserButton } from '@clerk/nextjs'
 import { usePathname } from 'next/navigation'
-import { Zap, LayoutDashboard, Users, Building2, TrendingUp, CheckSquare, LogOut } from 'lucide-react'
+import { Zap, LayoutDashboard, Users, Building2, TrendingUp, CheckSquare, BarChart3, LogOut } from 'lucide-react'
 import clsx from 'clsx'
 
 const NAV_ITEMS = [
@@ -12,6 +12,7 @@ const NAV_ITEMS = [
   { href: '/companies', label: 'Companies', icon: Building2 },
   { href: '/deals', label: 'Deals', icon: TrendingUp },
   { href: '/tasks', label: 'Tasks', icon: CheckSquare },
+  { href: '/reports', label: 'Reports', icon: BarChart3 },
 ]
 
 export default function Sidebar() {
